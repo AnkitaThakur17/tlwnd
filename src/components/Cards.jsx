@@ -2,11 +2,11 @@ import { toast, ToastContainer } from "react-toastify";
 import "react-toastify/dist/ReactToastify.css";
 
 const Cards = () => {
-  // Temporary toast function
+//Toast
   const handleAddToCart = () => {
     toast.error("Login first to add items to cart!", {
       position: "top-right",
-      autoClose: 2000, // disappears in 2 seconds
+      autoClose: 2000,
       theme: "colored",
     });
   };

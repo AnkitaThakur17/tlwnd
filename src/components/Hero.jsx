@@ -24,13 +24,13 @@ const Carousel = () => {
           autoplay={{ delay: 3000, disableOnInteraction: false }}
         >
           <SwiperSlide>
-            <div className="h-64 flex items-center justify-center text-white text-2xl rounded-lg">
+            <div className="h-64 flex items-center justify-center text-white text-2xl rounded-lg" style={{ objectFit: "cover", height: "300px", filter: "blur(2px) brightness(0.4)"}}>
               <img src="flash.jpeg" className="w-full" />
             </div>
           </SwiperSlide>
           <SwiperSlide>
-            <div className="h-64 flex items-center justify-center text-white text-2xl rounded-lg">
-              <img src="offer.jpeg" className="w-full" />
+            <div className="h-64 flex items-center justify-center text-white text-2xl rounded-lg" style={{ objectFit: "cover", height: "300px", filter: "blur(2px) brightness(0.4)"}}>
+              <img src="offer.jpeg" className="w-full"/>
             </div>
           </SwiperSlide>
         </Swiper>
