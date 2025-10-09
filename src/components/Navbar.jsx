@@ -39,8 +39,9 @@ const Navbar = () => {
         <Link to ="/about">
         <span className="cursor-pointer hover:text-purple-700">Store</span>
         </Link>
-        
+        <Link to = "/store">
         <span className="cursor-pointer hover:text-purple-700">Sell</span>
+        </Link>
       </div>
     </div>
   );
