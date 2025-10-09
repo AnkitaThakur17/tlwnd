@@ -1,4 +1,16 @@
+import { toast, ToastContainer } from "react-toastify";
+import "react-toastify/dist/ReactToastify.css";
+
 const Cards = () => {
+  // Temporary toast function
+  const handleAddToCart = () => {
+    toast.error("Login first to add items to cart!", {
+      position: "top-right",
+      autoClose: 2000, // disappears in 2 seconds
+      theme: "colored",
+    });
+  };
+
   const products = [
     {
       img: "cement.jpeg",
@@ -41,14 +53,11 @@ const Cards = () => {
               key={idx}
               className="bg-white shadow-md rounded-xl p-5 overflow-hidden hover:shadow-lg transition duration-300 flex flex-col"
             >
-              {/* Image */}
               <img
                 src={item.img}
                 alt={item.title}
                 className="w-full h-48 object-cover"
               />
-
-              {/* Content */}
               <div className="p-4 flex flex-col flex-grow">
                 <h3 className="font-semibold text-lg mb-2">{item.title}</h3>
                 <p className="text-gray-700 mb-4">
@@ -56,7 +65,10 @@ const Cards = () => {
                 </p>
                 <div className="mt-auto">
                   <p className="text-violet-600 font-bold mb-3">{item.price}</p>
-                  <button className="bg-violet-500 hover:bg-violet-600 text-white py-2 px-4 rounded-md w-full transition">
+                  <button
+                    onClick={handleAddToCart}
+                    className="bg-violet-500 hover:bg-violet-600 text-white py-2 px-4 rounded-md w-full transition"
+                  >
                     Add to Cart
                   </button>
                 </div>
@@ -65,6 +77,8 @@ const Cards = () => {
           ))}
         </div>
       </div>
+
+      <ToastContainer />
     </>
   );
 };

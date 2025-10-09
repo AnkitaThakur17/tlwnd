@@ -1,9 +1,14 @@
+import { Link } from "react-router-dom";
+
 const Navbar = () => {
   return (
     <div className="w-full bg-purple-700 text-white">
       {/* Top search bar */}
       <div className="flex items-center justify-between px-6 py-3">
+        <Link to="/" >
         <img src='/logo.webp' className='mb-4'></img>
+        </Link>
+        
         {/* Search input */}
         <input
           type="text"
@@ -16,7 +21,7 @@ const Navbar = () => {
             CyberLunes Hasta 55% OFF
           </span>
           <span className="text-sm cursor-pointer hover:underline">Profile</span>
-          <span className="text-sm cursor-pointer hover:underline">English</span>
+          <Link to="/login" className="text-sm cursor-pointer hover:underline">Login</Link>
         </div>
       </div>
 
@@ -27,8 +32,14 @@ const Navbar = () => {
         </span>
         <span className="cursor-pointer hover:text-purple-700">Supermarket</span>
         <span className="cursor-pointer hover:text-purple-700">Combo</span>
+
+        <Link to= "/products">
         <span className="cursor-pointer hover:text-purple-700">Shop</span>
+        </Link>
+        <Link to ="/about">
         <span className="cursor-pointer hover:text-purple-700">Store</span>
+        </Link>
+        
         <span className="cursor-pointer hover:text-purple-700">Sell</span>
       </div>
     </div>
