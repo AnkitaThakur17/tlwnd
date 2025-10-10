@@ -10,6 +10,9 @@ import Login from "./pages/Login";
 import About from "./pages/About";
 import Products from "./pages/Products";
 import Store from "./pages/Store";
+import Review from "./pages/Review"
+import Accordion from "./pages/Accordion";
+import Select from "./pages/Select";
 
 function App() {
   return (
@@ -34,6 +37,9 @@ function App() {
           <Route path="/about" element={<About />} />
           <Route path="/products" element={<Products />} />
           <Route path="/store" element={<Store />} />
+          <Route path="/review" element={<Review/>}/>
+          <Route path="/accordion" element={<Accordion/>}/>
+          <Route path="/select" element={<Select/>}/>
         </Routes>
       </BrowserRouter>
     </>

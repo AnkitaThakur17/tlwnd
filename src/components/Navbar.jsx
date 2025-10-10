@@ -30,18 +30,27 @@ const Navbar = () => {
         <span className="cursor-pointer font-medium border-b-2 border-purple-700 pb-1">
           Home
         </span>
-        <span className="cursor-pointer hover:text-purple-700">Supermarket</span>
-        <span className="cursor-pointer hover:text-purple-700">Combo</span>
+
+        <Link to="/review">
+         <span className="cursor-pointer hover:text-purple-700">Supermarket</span>
+        </Link>
+       
+       <Link to="/accordion">
+       <span className="cursor-pointer hover:text-purple-700">Combo</span>
+       </Link>
 
         <Link to= "/products">
         <span className="cursor-pointer hover:text-purple-700">Shop</span>
         </Link>
+
         <Link to ="/about">
         <span className="cursor-pointer hover:text-purple-700">Store</span>
         </Link>
+
         <Link to = "/store">
         <span className="cursor-pointer hover:text-purple-700">Sell</span>
         </Link>
+        
       </div>
     </div>
   );

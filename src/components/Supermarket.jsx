@@ -1,3 +1,5 @@
+import { Link } from "react-router-dom";
+
 const Supermarket = () => {
   const cards = [
     { img: "water.webp" },
@@ -17,9 +19,9 @@ const Supermarket = () => {
         <h6 className="text-red-600 font-bold mb-1">For you</h6>
         <div className="w-10 h-[3px] bg-pink-600 rounded mb-2"></div>
         <h3 className="font-bold text-xl mb-3">Supermarket</h3>
-        <button className="bg-violet-500 px-4 py-2 rounded-xl text-white hover:bg-violet-600 transition">
+        <Link to="/select" className="bg-violet-500 px-4 py-2 rounded-xl text-white hover:bg-violet-600 transition">
           View all
-        </button>
+        </Link>
       </div>
 
       {/* Content Section */}
