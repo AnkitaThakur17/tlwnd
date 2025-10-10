@@ -1,12 +1,28 @@
 import React, { useState } from "react";
 import { FcGoogle } from "react-icons/fc";
-import DatePicker from "react-datepicker";
 import "react-datepicker/dist/react-datepicker.css";
+
+import { DatePicker, Space, TimePicker } from "antd";
+import dayjs from "dayjs";
+import customParseFormat from "dayjs/plugin/customParseFormat";
 import Modal from "../components/Modal";
+
+dayjs.extend(customParseFormat);
 
 const Login = () => {
   const [selectedDate, setSelectedDate] = useState(null);
   const [showModal, setShowModal] = useState(false);
+
+  // DatePicker change
+  const onChangeDate = (date, dateString) => {
+    console.log("Selected Date:", date, dateString);
+    setSelectedDate(dateString);
+  };
+
+  // TimePicker change
+  const onChangeTime = (time, timeString) => {
+    console.log("Selected Time:", time, timeString);
+  };
 
   const handleLogin = (e) => {
     e.preventDefault();
@@ -59,20 +75,37 @@ const Login = () => {
             />
           </div>
 
-          {/* Date */}
-          <div>
-            <label className="block text-gray-700 font-medium mb-1">
-              Select Date & Time
-            </label>
+          {/* Ant Design DatePickers */}
+          <Space direction="vertical" className="w-full">
+            <DatePicker onChange={onChangeDate} className="w-full" />
             <DatePicker
-              selected={selectedDate}
-              onChange={(date) => setSelectedDate(date)}
-              showTimeSelect
-              timeFormat="HH:mm"
-              timeIntervals={15}
-              dateFormat="MMMM d, yyyy h:mm aa"
-              placeholderText="Select date and time"
-              className="w-95 px-4 py-2 border rounded-lg focus:ring-2 focus:ring-pink-400 outline-none"
+              onChange={onChangeDate}
+              picker="week"
+              className="w-full"
+            />
+            <DatePicker
+              onChange={onChangeDate}
+              picker="month"
+              className="w-full"
+            />
+            <DatePicker
+              onChange={onChangeDate}
+              picker="quarter"
+              className="w-full"
+            />
+            <DatePicker
+              onChange={onChangeDate}
+              picker="year"
+              className="w-full"
+            />
+          </Space>
+
+          {/* Ant Design TimePicker */}
+          <div className="w-full mt-4">
+            <TimePicker
+              onChange={onChangeTime}
+              defaultOpenValue={dayjs("00:00:00", "HH:mm:ss")}
+              className="w-full"
             />
           </div>
 
@@ -94,6 +127,8 @@ const Login = () => {
             Login
           </button>
         </form>
+
+        {/* Modal */}
         <Modal
           isOpen={showModal}
           onClose={handleCancel}
