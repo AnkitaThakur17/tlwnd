@@ -23,7 +23,7 @@ const Combo = () => {
       </div>
 
       {/* Content Section */}
-      <div className="flex flex-col md:flex-row items-center justify-center w-full gap-6">
+      <div className="flex flex-col md:flex-row items-center justify-center w-full gap-6 p-5">
         {/* Left Image */}
         <div className="w-full md:w-1/2 p-5">
           <img

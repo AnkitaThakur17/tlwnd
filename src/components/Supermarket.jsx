@@ -15,7 +15,7 @@ const Supermarket = () => {
   return (
     <>
       {/* Header Section */}
-      <div className="flex flex-col items-center text-center mb-6">
+      <div className="flex flex-col items-center text-center mb-6 ">
         <h6 className="text-red-600 font-bold mb-1">For you</h6>
         <div className="w-10 h-[3px] bg-pink-600 rounded mb-2"></div>
         <h3 className="font-bold text-xl mb-3">Supermarket</h3>
@@ -25,7 +25,7 @@ const Supermarket = () => {
       </div>
 
       {/* Content Section */}
-      <div className="flex flex-col md:flex-row items-center justify-center w-full gap-6">
+      <div className="flex flex-col md:flex-row items-center justify-center w-full gap-6 p-5">
         {/* Left Image */}
         <div className="w-full md:w-1/2 p-5">
           <img
